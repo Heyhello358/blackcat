@@ -1,49 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#06281b">
-  <title>Card Lab</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
-    <defs>
-      <symbol id="s-spade" viewBox="0 0 100 100"><path fill="currentColor" d="M50 6C20 31 5 48 5 66c0 14 11 24 24 24 9 0 17-5 21-13 4 8 12 13 21 13 13 0 24-10 24-24C95 48 80 31 50 6z"/><path fill="currentColor" d="M44 78h12l8 20H36z"/></symbol>
-      <symbol id="s-heart" viewBox="0 0 100 100"><path fill="currentColor" d="M50 92C20 67 5 50 5 32 5 17 16 7 29 7c9 0 17 5 21 13 4-8 12-13 21-13 13 0 24 10 24 25 0 18-15 35-45 60z"/></symbol>
-      <symbol id="s-diamond" viewBox="0 0 100 100"><path fill="currentColor" d="M50 3 86 50 50 97 14 50z"/></symbol>
-      <symbol id="s-club" viewBox="0 0 100 100"><circle fill="currentColor" cx="50" cy="27" r="21"/><circle fill="currentColor" cx="27" cy="60" r="21"/><circle fill="currentColor" cx="73" cy="60" r="21"/><path fill="currentColor" d="M44 58h12l9 40H35z"/></symbol>
-    </defs>
-  </svg>
-  <div class="app">
-    <header class="topbar">
-      <div class="brand"><svg class="brand-mark" viewBox="0 0 100 100"><use href="#s-spade"/></svg><span class="brand-name">Card <b>Lab</b></span></div>
-      <button class="btn-new" id="btn-new">New deck</button>
-    </header>
-    <main class="table">
-      <section class="intro">
-        <p class="eyebrow">A SIMPLE CARD EXPLORER</p>
-        <h1>Explore the deck.</h1>
-        <p>Draw cards, discover their suits, and build your collection. No betting or points.</p>
-      </section>
-      <section class="draw-area" aria-label="Your cards">
-        <div class="zone-head"><span class="zone-label">Your collection</span><span class="value-badge" id="draw-count">0 / 52</span></div>
-        <div class="hands"><div class="hand" id="card-hand" data-n="0"></div></div>
-        <div class="status" id="status" role="status" aria-live="polite">Your deck is ready. Draw your first card!</div>
-      </section>
-      <section class="deck-info">
-        <div><span class="hud-label">Cards remaining</span><strong id="remaining">52</strong></div>
-        <div><span class="hud-label">Cards collected</span><strong id="collected">0</strong></div>
-      </section>
-      <div class="actions">
-        <button class="btn btn-deal" id="btn-draw">Draw a card</button>
-        <button class="btn btn-ghost" id="btn-clear">Clear collection</button>
-      </div>
-    </main>
-    <footer class="footer">CARD LAB <span>·</span> A FREE PLAYING-CARD EXPLORER</footer>
-  </div>
-  <script src="cards.js"></script>
-  <script src="game.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#062719"><title>Royal Cards</title><link rel="stylesheet" href="style.css"></head><body>
+<svg class="symbols" aria-hidden="true"><defs>
+<symbol id="s-spade" viewBox="0 0 100 100"><path fill="currentColor" d="M50 6C20 31 5 48 5 66c0 14 11 24 24 24 9 0 17-5 21-13 4 8 12 13 21 13 13 0 24-10 24-24C95 48 80 31 50 6z"/><path fill="currentColor" d="M44 78h12l8 20H36z"/></symbol>
+<symbol id="s-heart" viewBox="0 0 100 100"><path fill="currentColor" d="M50 92C20 67 5 50 5 32 5 17 16 7 29 7c9 0 17 5 21 13 4-8 12-13 21-13 13 0 24 10 24 25 0 18-15 35-45 60z"/></symbol>
+<symbol id="s-diamond" viewBox="0 0 100 100"><path fill="currentColor" d="M50 3 86 50 50 97 14 50z"/></symbol>
+<symbol id="s-club" viewBox="0 0 100 100"><circle fill="currentColor" cx="50" cy="27" r="21"/><circle fill="currentColor" cx="27" cy="60" r="21"/><circle fill="currentColor" cx="73" cy="60" r="21"/><path fill="currentColor" d="M44 58h12l9 40H35z"/></symbol>
+</defs></svg>
+<div class="app"><header class="topbar"><a class="brand" href="./"><span class="brand-mark"><svg viewBox="0 0 100 100"><use href="#s-spade"/></svg></span>ROYAL <b>CARDS</b></a><div class="top-actions"><span class="deck-chip">● CLASSIC DECK</span><button class="btn btn-small" id="btn-new">New deck</button></div></header>
+<main class="main"><div class="heading"><p class="eyebrow">THE CARD TABLE</p><h1>Take a card.</h1><p class="subtitle">A classic deck, ready to explore. Draw cards and build your collection.</p></div>
+<section class="felt" aria-label="Card collection"><div class="felt-top"><span class="section-label">✦ YOUR COLLECTION</span><span class="count-pill" id="draw-count">0 / 52</span></div><div class="collection" id="card-hand" aria-live="polite" data-n="0"></div><p class="status" id="status" role="status">Your deck is ready. Draw your first card.</p></section>
+<section class="stats" aria-label="Deck statistics"><div class="stat"><span class="stat-label">CARDS LEFT</span><strong id="remaining">52</strong></div><i></i><div class="stat"><span class="stat-label">COLLECTED</span><strong id="collected">0</strong></div><i></i><div class="stat"><span class="stat-label">DECK SIZE</span><strong>52</strong></div></section>
+<div class="controls"><button class="btn btn-primary" id="btn-draw">＋ Draw a card</button><button class="btn btn-secondary" id="btn-clear">Clear collection</button></div><p class="note">NO WAGERS · JUST CARDS</p></main><footer>ROYAL CARDS <span>✦</span> A FREE CARD EXPLORER</footer></div>
+<script src="cards.js"></script><script src="game.js"></script></body></html>
