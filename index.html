@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#06281b">
-  <title>Royal 21 – Blackjack</title>
+  <title>Royal 21 – Blackjack Practice</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-phase="betting">
@@ -37,7 +37,7 @@
     <header class="topbar">
       <div class="brand">
         <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#s-spade"/></svg>
-        <span class="brand-name"><span class="long">Royal </span><b>21</b></span>
+        <span class="brand-name"><span class="long">Royal </span><b>21</b><small class="practice-tag">PRACTICE</small></span>
       </div>
       <div class="top-actions">
         <button class="icon-btn" id="btn-sound" aria-label="Sound effects" aria-pressed="true" title="Sound effects">
@@ -59,13 +59,14 @@
     </header>
 
     <!-- ===== Table ===== -->
+    <div class="practice-notice" role="note">PRACTICE MODE · Virtual points only · No real money, deposits or cash-out</div>
     <main class="table" id="table">
       <svg class="table-art" viewBox="0 0 800 300" aria-hidden="true">
         <defs>
           <path id="arc1" d="M70 170 Q400 20 730 170"/>
           <path id="arc2" d="M130 232 Q400 120 670 232"/>
         </defs>
-        <text><textPath href="#arc1" startOffset="50%" text-anchor="middle">BLACKJACK PAYS 3 TO 2</textPath></text>
+        <text><textPath href="#arc1" startOffset="50%" text-anchor="middle">BLACKJACK PRACTICE</textPath></text>
         <text class="small"><textPath id="art-rule" href="#arc2" startOffset="50%" text-anchor="middle">DEALER STANDS ON ALL 17s</textPath></text>
       </svg>
 
@@ -92,8 +93,8 @@
     <footer class="controls">
       <div class="controls-inner">
         <div class="hud">
-          <div class="hud-item"><span class="hud-label">Balance</span><span class="hud-value" id="balance">$1,000</span></div>
-          <div class="hud-item"><span class="hud-label">Bet</span><span class="hud-value gold" id="bet">$0</span></div>
+          <div class="hud-item"><span class="hud-label">Practice points</span><span class="hud-value" id="balance">$1,000</span></div>
+          <div class="hud-item"><span class="hud-label">Points in play</span><span class="hud-value gold" id="bet">$0</span></div>
         </div>
 
         <div class="panel bet-panel" id="bet-panel">
@@ -162,10 +163,10 @@
         <div class="stat"><span>Losses</span><b data-stat="losses" class="neg">0</b></div>
         <div class="stat"><span>Pushes</span><b data-stat="pushes">0</b></div>
         <div class="stat"><span>Blackjacks</span><b data-stat="blackjacks">0</b></div>
-        <div class="stat"><span>Net result</span><b data-stat="net" id="stat-net">$0</b></div>
-        <div class="stat wide"><span>Best balance</span><b data-stat="best">$1,000</b></div>
+        <div class="stat"><span>Net result</span><b data-stat="net" id="stat-net">0 pts</b></div>
+        <div class="stat wide"><span>Best balance</span><b data-stat="best">1,000 pts</b></div>
       </div>
-      <p class="fineprint">Each hand counts as one game (split hands count separately).</p>
+      <p class="fineprint">Practice statistics only. Points have no cash value and cannot be purchased, transferred or redeemed.</p>
       <div class="modal-actions"><button class="btn btn-primary" data-close>Close</button></div>
     </div>
   </dialog>
