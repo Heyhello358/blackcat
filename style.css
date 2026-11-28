@@ -21,3 +21,23 @@ button:active{transform:scale(.97)}button:focus-visible{outline:3px solid var(--
 .actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.btn-ghost{background:#ffffff12;border:1px solid var(--line);color:var(--text)}.btn-ghost:hover{background:#ffffff20}
 .footer{text-align:center;padding:18px;color:#9db8aa;font-size:10px;letter-spacing:.2em}.footer span{color:var(--gold)}
 @media(max-width:520px){.table{gap:20px}.draw-area{padding:16px 8px}.hands{gap:6px}.card{width:clamp(54px,16vw,82px);height:calc(clamp(54px,16vw,82px)*1.4)}.deck-info{gap:30px}}
+
+/* Playing-card faces */
+.card{position:relative;perspective:900px}
+.card-inner,.face{position:absolute;inset:0}
+.face{border-radius:10px;overflow:hidden;backface-visibility:hidden}
+.face.front{background:linear-gradient(145deg,#fff,#e9e9e9);border:1px solid #d5d5d5;color:#171717}
+.corner{position:absolute;display:flex;flex-direction:column;align-items:center;gap:1px;font:bold 14px Georgia,serif;line-height:1}
+.corner.tl{top:7px;left:7px}
+.corner.br{right:7px;bottom:7px;transform:rotate(180deg)}
+.suit{display:block;width:17px;height:17px;fill:currentColor}
+.corner .suit{width:11px;height:11px}
+.pip{position:absolute;width:18px;height:18px;transform:translate(-50%,-50%)}
+.pip.flip{transform:translate(-50%,-50%) rotate(180deg)}
+.pip.ace{width:42px;height:42px}
+.court{position:absolute;inset:19%;border:2px double #c7b98e;border-radius:5px;display:grid;place-items:center;background:linear-gradient(135deg,#fff,#f1e8d2)}
+.court-letter{font: bold 38px Georgia,serif;color:#b18b3e}
+.court-suit{position:absolute;width:15px;height:15px}
+.court-suit.tl{top:7px;left:7px}
+.court-suit.br{right:7px;bottom:7px;transform:rotate(180deg)}
+.card.red{color:#bd2639}.card.black{color:#171717}
